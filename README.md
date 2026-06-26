@@ -1,4 +1,4 @@
-# CodeAlpha Task 2: Speech Emotion Recognition
+# CodeAlpha Task :CodeAlpha_Emotion_Recognition_from_Speech
 
 ##  Project Overview
 This repository hosts a production-grade Speech Emotion Recognition (SER) framework driven by a custom 1D Temporal Convolutional Neural Network (CNN) architecture. Sourced using the uncorrupted Toronto Emotional Speech Source (TESS) dataset, this engine isolates spatial-temporal auditory characteristics to classify human emotional cues into explicit biometric targets with institutional-grade accuracy.
